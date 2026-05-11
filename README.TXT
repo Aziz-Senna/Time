@@ -30,3 +30,10 @@ the projects runtime path.
 in the Projects window and choose Properties. Then click Run and enter the
 class name in the Main Class field. Alternatively, you can manually type the
 class name in the manifest Main-Class element.
+
+===============
+TO ADD RINGINGS
+===============
+
+You have to go in the music folder and add whatever you want.
+But the file must have the .wav extension, the app doesn't allow the .mp3 files. 
